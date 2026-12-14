@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CODI ERP: precios y competencia 2026</title>
+<meta name="description" content="Cómo están los paquetes de CODI frente a la competencia en Colombia, qué mejorar y la lista de precios propuesta para CODI como ERP, con los módulos nuevos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#070f26);--soft:light-dark(#f2f4f9,#0d1838);--panel:light-dark(#ffffff,#0f1c40);
+--ink:light-dark(#0b1630,#e9edf7);--dim:light-dark(#525d75,#a6b0c8);--line:light-dark(#dde2ec,#22305a);
+--band:#0b1f4b;--bandink:#ffffff;--mag:light-dark(#c70f55,#ff5c95);
+--win:light-dark(#137a4b,#5fd39a);--tie:light-dark(#9a6400,#f2b350);--lose:light-dark(#b3261e,#f28b82);
+--us:light-dark(#0b1f4b,#8fb0ff);--them:light-dark(#b9c2d6,#3a4a78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(30px,4.6vw,50px);max-width:22ch}
+h2{font-size:clamp(25px,3.2vw,36px);margin-bottom:.35em}
+h3{font-size:19px;margin:0 0 .4em}
+p{margin:.5em 0 0;max-width:72ch}
+.in{max-width:1240px;margin:0 auto}
+section,header{padding:clamp(28px,4vw,56px) max(4vw,16px)}
+header{background:var(--band);color:var(--bandink)}
+header p{color:#d6def2;font-size:18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13em),1fr));gap:18px;margin-top:28px}
+.kpis div{border-top:3px solid #ff5c95;padding-top:8px}
+.kpis b{display:block;font:800 clamp(26px,3.4vw,38px)/1.05 "Red Hat Display",sans-serif}
+.kpis span{color:#c4cde4;font-size:14.5px}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc .in{display:flex;gap:4px;overflow-x:auto;padding:6px max(4vw,16px)}
+nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;padding:10px 12px;border-radius:8px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--soft)}
+@media(max-width:900px){nav.toc{position:static}}
+html{scroll-padding-top:64px}
+.soft{background:var(--soft)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,30em),1fr));gap:22px;margin-top:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.verdict{font:700 13.5px "Red Hat Text",sans-serif;padding:3px 10px;border-radius:12px;color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent);white-space:nowrap}
+.sub{color:var(--dim);font-size:14px;margin:0 0 10px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 10px;align-items:center;padding:5px 0}
+.row .n{font-size:14px;line-height:1.25}
+.row .n small{display:block;color:var(--dim);font-size:12.5px}
+.row .b{display:flex;align-items:center;gap:8px}
+.row .b i{display:block;height:16px;border-radius:3px;background:var(--them);flex:none}
+.row.us .n{font-weight:700}
+.row.us .b i{background:var(--us)}
+.row.new .b i{background:var(--mag)}
+.row .b span{font-size:13.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.take{margin-top:10px;font-size:14.5px;border-left:3px solid var(--c);padding-left:10px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13.5px;color:var(--dim);margin-top:10px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+ol.fix{list-style:none;padding:0;margin:20px 0 0;counter-reset:f;display:grid;gap:12px}
+ol.fix li{counter-increment:f;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ol.fix li::before{content:counter(f);grid-row:span 3;font:800 26px/1 "Red Hat Display",sans-serif;color:var(--mag);min-width:1.2em}
+ol.fix b{font-size:17px}
+ol.fix p{margin:0;font-size:15px;color:var(--dim)}
+ol.fix .now{color:var(--ink);font-size:15px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-family:"Red Hat Display",sans-serif;font-size:14px;background:var(--soft)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hl td{background:color-mix(in srgb,var(--mag) 7%,transparent)}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;background:var(--soft);color:var(--dim);white-space:nowrap}
+.pill.t{background:color-mix(in srgb,var(--mag) 14%,transparent);color:var(--mag)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
+.tabs button{font:600 15px "Red Hat Text",sans-serif;min-height:44px;padding:8px 16px;border-radius:22px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--band);border-color:var(--band);color:#fff}
+.tabs button:focus-visible,nav.toc a:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.note{color:var(--dim);font-size:13.5px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));gap:14px;margin-top:18px}
+.rules div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.rules b{display:block;margin-bottom:4px}
+.rules p{margin:0;font-size:15px}
+.rules .was{display:block;color:var(--dim);font-size:13.5px;margin-top:6px}
+ul.todo{padding-left:1.2em}ul.todo li{margin:.4em 0}
+.src{font-size:13.5px;color:var(--dim);columns:2 22em}
+.src a{color:inherit;overflow-wrap:anywhere}
+footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1px solid var(--line)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--dim);font-weight:600;white-space:normal}.stack td:empty{display:none}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header>
+  <div class="in">
+    <h1>CODI ya es más barato en propiedad horizontal y contabilidad. Perdemos en facturación de alto volumen, en nómina grande y en los adicionales de PH.</h1>
+    <p>Revisamos las cinco listas de precios que se usan hoy, las comparamos con los precios públicos de 25 competidores en Colombia (leídos el 14 de diciembre de 2026) y armamos la lista de CODI como ERP, con los 22 módulos nuevos que están en pruebas.</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Secciones"><div class="in">
+  <a href="#competencia">Frente a la competencia</a>
+  <a href="#mejorar">Qué mejorar</a>
+  <a href="#lista">Lista de precios ERP</a>
+  <a href="#nuevos">Módulos nuevos</a>
+  <a href="#reglas">Reglas comunes</a>
+  <a href="#pendientes">Antes de publicar</a>
+  <a href="#fuentes">Fuentes</a>
+</div></nav>
+
+<section id="competencia">
+  <div class="in">
+    <h2>Dónde estamos frente a la competencia</h2>
+    <p>Precio mensual en pesos para el mismo caso. Cuando el competidor solo cobra anual, se muestra el equivalente al mes. Siigo y Alegra dan su descuento anual solo el primer año a clientes nuevos y renuevan a precio de lista.</p>
+    <div class="legend"><span style="--c:var(--us)">CODI hoy</span><span style="--c:var(--mag)">CODI con la propuesta de esta página</span><span style="--c:var(--them)">Competencia</span></div>
+    <div class="grid2" id="cmp"></div>
+  </div>
+</section>
+
+<section id="mejorar" class="soft">
+  <div class="in">
+    <h2>Qué debemos mejorar</h2>
+    <p>En orden de impacto. Los primeros tres son de precio; los demás son de cómo vendemos.</p>
+    <ol class="fix" id="fix"></ol>
+  </div>
+</section>
+
+<section id="lista">
+  <div class="in">
+    <h2>Lista de precios propuesta: CODI ERP 2026</h2>
+    <p>Precios mensuales en pesos, IVA incluido. Pago anual: paga 10 meses y usa 12. La base de propiedad horizontal es la lista de octubre; lo que cambia frente a hoy está marcado en la columna «Hoy».</p>
+    <div class="tabs" id="tabs" role="group" aria-label="Línea de producto"></div>
+    <div id="tab"></div>
+  </div>
+</section>
+
+<section id="nuevos" class="soft">
+  <div class="in">
+    <h2>Los módulos nuevos y cómo se cobran</h2>
+    <p>Los marcados «en pruebas» están hoy solo en el ambiente de pruebas, cada uno con su licencia y permisos; los dos asistentes de IA ya existen pero no tienen precio en ninguna lista. Algunos se incluyen en los planes altos para que el cliente suba de plan; otros se cobran aparte porque tienen costo propio (IA, abogados) o un comprador distinto (revisor fiscal, administradora).</p>
+    <div class="scroll" style="margin-top:18px"><table class="stack" id="mods"></table></div>
+  </div>
+</section>
+
+<section id="reglas">
+  <div class="in">
+    <h2>Reglas iguales para todos los productos</h2>
+    <p>Hoy cada documento tiene reglas distintas. Estas reemplazan a todas.</p>
+    <div class="rules" id="rules"></div>
+  </div>
+</section>
+
+<section id="pendientes" class="soft">
+  <div class="in">
+    <h2>Antes de publicar estos precios</h2>
+    <ul class="todo" id="todo"></ul>
+  </div>
+</section>
+
+<section id="fuentes">
+  <div class="in">
+    <h2>Fuentes</h2>
+    <p class="note">Documentos de CODI revisados: Tarifas 2026 Multiusuarios (versión febrero), Tarifas 2026 Nuevos PH (octubre), Catálogo de productos y líneas de negocio (6 de octubre), Cotización Facturación Electrónica 2026 y Cotización Nómina Electrónica 2026. Precios de la competencia leídos en sus páginas el 14 de diciembre de 2026; cambian sin aviso y conviene revisarlos cada trimestre.</p>
+    <div class="src" id="src" style="margin-top:12px"></div>
+  </div>
+</section>
+
+<footer>Documento de trabajo del equipo comercial de CODI, diciembre de 2026. Los precios de la propuesta no están aprobados.</footer>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = n => '$' + Math.round(n).toLocaleString('es-CO');
+const r9 = v => Math.round(v / 10000) * 10000 - 100;
+const V = {win:['Ganamos','var(--win)'], tie:['Parejos','var(--tie)'], lose:['Perdemos','var(--lose)']};
+
+document.getElementById('kpis').innerHTML = [
+  ['−37 %', 'CODI frente a SIPHO en un edificio de 100 apartamentos con contabilidad y app'],
+  ['2×', 'lo que cobra CODI por 1.000 facturas al mes frente a Loggro y Alegra'],
+  ['+28 %', 'nómina de 100 empleados en CODI frente a Siigo PRO (primer año)'],
+  ['22', 'módulos nuevos en pruebas que hoy no tienen precio']
+].map(k => '<div><b>' + k[0] + '</b><span>' + k[1] + '</span></div>').join('');
+
+// [título, caso, veredicto, filas [nombre, nota, precio, tipo: us|new|them], conclusión]
+const CMP = [
+ ['PH de 100 apartamentos', 'Contabilidad + administración + app de residentes', 'win', [
+   ['CODI COMBO (octubre)', 'tramo 76–100', 97900, 'us'],
+   ['CODI COMBO (febrero)', 'lista que aún circula', 119900, 'us'],
+   ['VeciiApp Pro', 'contabilidad básica', 95833, 'them'],
+   ['Civio', 'ejemplo de su página', 125000, 'them'],
+   ['SIPHO Contabilidad + App', '', 156500, 'them'],
+   ['Helisa Cloud PH', 'solo contabilidad', 226800, 'them'],
+   ['Propiedata Premium', 'anual; incluye citofonía', 441667, 'them']],
+  'Con la lista de octubre solo VeciiApp es más barato, y su contabilidad es más básica.'],
+ ['PH de 300 apartamentos con citofonía', 'Todo incluido: contabilidad, administración, app y citofonía', 'lose', [
+   ['CODI Total (octubre)', 'tramo 251–300, con parqueadero', 466900, 'us'],
+   ['CODI Total propuesto', 'citofonía nueva, parqueadero incluido', 319900, 'new'],
+   ['SIPHO Todo incluido', '', 417500, 'them'],
+   ['Propiedata Premium', 'anual', 441667, 'them'],
+   ['Kovive360', 'sin contabilidad', 260000, 'them'],
+   ['VeciiApp Pro + citofonía', 'anual, con equipos', 166800, 'them']],
+  'El COMBO es barato, pero la citofonía ($180.000) y el parqueadero ($130.000) lo vuelven el más caro.'],
+ ['Facturación, 1.000 documentos al mes', 'Solo facturación electrónica', 'lose', [
+   ['CODI Factura 1.000', '', 199900, 'us'],
+   ['CODI propuesta del 10-dic', '', 159900, 'us'],
+   ['CODI Factura 1.000 propuesto', '', 79900, 'new'],
+   ['Alegra Pro', 'ilimitado hasta $180 M de ingresos/mes', 99900, 'them'],
+   ['Loggro Premium', '1.500 documentos/mes', 96990, 'them'],
+   ['Dataico Empresarial', '4.000/mes, incluye contabilidad', 72000, 'them']],
+  'Cobramos $200 por documento; Dataico y Loggro cobran entre $18 y $124, y Alegra no limita documentos.'],
+ ['Facturación, hasta 50 documentos al mes', 'Pequeña empresa de servicios', 'tie', [
+   ['CODI Factura 50', '', 29900, 'us'],
+   ['CODI Factura 50 propuesto', '', 24900, 'new'],
+   ['CODI Factura 15', '', 14900, 'us'],
+   ['Alegra Emprendedor', 'ilimitado hasta $10 M de ingresos/mes', 17900, 'them'],
+   ['Siigo FE 120', '120 al año; solo anual', 22493, 'them'],
+   ['Dataico Emprendedor', '100/mes, incluye contabilidad', 36000, 'them']],
+  'Ganamos con Factura 15; con Factura 50 nos gana Alegra si el cliente vende menos de $10 M al mes.'],
+ ['Contabilidad, una empresa', 'Plan de entrada con facturación', 'win', [
+   ['CODI Esencial', '1 usuario, 50 documentos', 34900, 'us'],
+   ['Dataico Emprendedor', 'usuarios ilimitados, 100 documentos', 36000, 'them'],
+   ['Aliaddo El Camellador', 'solo anual', 62900, 'them'],
+   ['Alegra Contabilidad Emprendedor', '', 74900, 'them'],
+   ['ContaPyme Pyme esencial', 'documentos aparte', 80250, 'them'],
+   ['Siigo Nube Profesional', 'solo anual', 145993, 'them']],
+  'Somos los más baratos junto con Dataico. Esencial no necesita cambio.'],
+ ['Nómina completa, 25 empleados', 'Liquidación + nómina electrónica', 'tie', [
+   ['CODI Nómina completa Pequeña', '', 79900, 'us'],
+   ['CODI propuesto', 'incluye portal del empleado', 69900, 'new'],
+   ['Siigo Nómina PLUS', 'ilimitados, sin PILA, solo anual', 62494, 'them'],
+   ['Siigo Nómina PRO', 'con PILA, solo anual', 116869, 'them'],
+   ['Alegra Nómina Pro', '', 139000, 'them'],
+   ['Loggro Estándar', '', 141760, 'them']],
+  'Solo Siigo PLUS es más barato, y no trae PILA.'],
+ ['Nómina completa, 100 empleados', 'Liquidación + nómina electrónica + PILA', 'lose', [
+   ['CODI Nómina completa Grande', '', 149900, 'us'],
+   ['CODI propuesto', 'incluye portal del empleado', 109900, 'new'],
+   ['Siigo Nómina PRO', 'primer año; luego $155.825', 116869, 'them'],
+   ['Helisa Cloud Nómina', '', 260820, 'them'],
+   ['Loggro Estándar', '', 366010, 'them'],
+   ['Buk', '+ IVA', 1230006, 'them']],
+  'El catálogo dice que somos 20 % más baratos que Siigo. Es al revés: Siigo PRO cubre empleados ilimitados.'],
+ ['Contador con 20 empresas', 'Contabilidad de todas sus empresas', 'lose', [
+   ['CODI Contador 20', 'incluye 1.000 documentos', 429900, 'us'],
+   ['CODI Contador Base propuesto', 'empresas ilimitadas, sin documentos', 49900, 'new'],
+   ['Siigo Contador ilimitado', 'solo anual, sin facturación', 44658, 'them'],
+   ['Aliaddo Plan contador', 'hasta 99 empresas', 40000, 'them'],
+   ['Helisa Cloud Contador', 'por usuario; gratis el 1er año', 45000, 'them'],
+   ['ContaPyme Contador estándar', 'anual', 66667, 'them']],
+  'El mercado le cobra al contador casi nada y gana con la facturación de cada empresa.']
+];
+
+document.getElementById('cmp').innerHTML = CMP.map(c => {
+  const max = Math.max(...c[3].map(r => r[2]));
+  return '<div class="card"><h3>' + esc(c[0]) + '<span class="verdict" style="--c:' + V[c[2]][1] + '">' + V[c[2]][0] + '</span></h3><p class="sub">' + esc(c[1]) + '</p>' +
+    c[3].map(r => '<div class="row ' + r[3] + '"><div class="n">' + esc(r[0]) + (r[1] ? '<small>' + esc(r[1]) + '</small>' : '') + '</div><div class="b"><i style="width:' + Math.max(2, r[2] / max * 72) + '%"></i><span>' + $(r[2]) + '</span></div></div>').join('') +
+    '<p class="take" style="--c:' + V[c[2]][1] + '">' + esc(c[4]) + '</p></div>';
+}).join('');
+
+const FIX = [
+ ['Una sola lista de precios para PH', 'Hoy circulan dos: la de febrero (COMBO de 76–100 apartamentos a $119.900) y la de octubre ($97.900). Un asesor puede cotizar 20 % más caro sin saberlo.', 'Dejar la de octubre como única y retirar la de febrero. A los clientes que pagan la de febrero, mantenerles el precio hasta su renovación.'],
+ ['Bajar los adicionales de PH', 'Citofonía ($130.000 a $250.000) y parqueadero de visitantes ($90.000 a $250.000) cuestan más que el COMBO mismo. Kovive360, VeciiApp y Vecindapp incluyen visitantes y cobran la citofonía mucho más barata.', 'Citofonía entre $79.900 y $199.900; parqueadero de visitantes incluido en el módulo administrativo. CODI Total queda 20–30 % por debajo de SIPHO y Propiedata.'],
+ ['Facturación y nómina para clientes grandes', 'Factura 1.000 cuesta $200 por documento contra $65–100 en Loggro y Alegra. Nómina completa de 51 a 100 empleados cuesta $149.900 contra $116.869 de Siigo PRO, que es ilimitado.', 'Bajar los tramos altos de facturación y sumar la línea ilimitada por ingresos; ponerle techo a la nómina desde 50 empleados.'],
+ ['Corregir las comparaciones de las cotizaciones', 'La cotización de facturación compara contra el plan de contabilidad de Alegra ($674.100), no contra su plan de solo facturación ($161.100 al año). El catálogo dice que Siigo cobra $1.869.900 «para 100 empleados»: es el precio de lista de Nómina PRO con empleados ilimitados. La lista de PH dice que la competencia cobra $1.500–$2.000 por apartamento y que la competencia sin nube cobra $500.000 fijos: no hay fuente y el mercado real está entre $390 y $4.400.', 'Reemplazar esas tablas por las de esta página. Si un cliente revisa la comparación y no le cuadra, perdemos la venta.'],
+ ['El botón PSE', 'Cobramos a la copropiedad $1.000 por pago (hasta 100 apartamentos) y $2.500 por cada retiro. El costo de ACH está entre $156 y $375 por pago; VeciiApp anuncia «sin comisiones» y SIPHO y ConjuntosApp se lo cobran al propietario.', 'Ofrecer las dos opciones: que la comisión la pague el residente al pagar, o un precio menor para la copropiedad ($500). Es un argumento de venta, no un ingreso a defender.'],
+ ['Plan de entrada para contadores', 'Nuestro plan Contador 5 cuesta $149.900. Siigo, Aliaddo y Helisa dejan llevar empresas ilimitadas por $40.000–$45.000 al mes y ganan con la facturación y la nómina de cada empresa.', 'Contador Base a $49.900: contabilidad de empresas ilimitadas, sin documentos. Cada empresa compra su facturación o nómina con 20 % de descuento. El plan Contador actual queda como «Contador Plus».'],
+ ['Ponerle precio a los 22 módulos nuevos', 'ERP, impuestos, revisoría fiscal, informe de gestión, Recupera, SG-SST, portal del empleado, vivienda turística, IA y proyectos de inversión están en pruebas y ningún documento comercial dice cuánto cuestan.', 'La tabla «Módulos nuevos» de abajo: unos incluidos en los planes altos para empujar la subida de plan, otros aparte.'],
+ ['Unificar las reglas', 'La prueba gratis es de 30 días en las cotizaciones y de 15 en el catálogo. El descuento a contadores es 35 % desde el 5.º conjunto en PH, 20 % desde 3 empresas en facturación y nómina, y el catálogo lo reemplaza por el plan Contadores. Los documentos sin usar no se acumulan en una cotización y sí en la propuesta del 10 de diciembre.', 'Las reglas de la sección «Reglas comunes».'],
+ ['Vender lo que ya está confirmado', 'El catálogo vende funciones marcadas «(confirmar)»: PILA, liquidación de contrato, archivo de pago al banco, plantilla de Excel, RADIAN y POS electrónico.', 'Confirmar con producto cuáles están en producción antes de que salgan en una cotización.'],
+ ['Usar a nuestro favor los descuentos de la competencia', 'Siigo y Alegra dan 25 % el primer año y renuevan a precio de lista: Siigo PRO pasa de $116.869 a $155.825 al mes.', 'Decirlo en la cotización: «CODI te congela el precio y renueva igual».']
+];
+document.getElementById('fix').innerHTML = FIX.map(f => '<li><b>' + esc(f[0]) + '</b><p>' + esc(f[1]) + '</p><p class="now">→ ' + esc(f[2]) + '</p></li>').join('');
+
+// ---------- Lista de precios ----------
+const PH = [['1–20',35900],['21–50',58900],['51–75',84900],['76–100',97900],['101–130',130900],['131–160',147900],['161–200',166900],['201–250',209900],['251–300',238900],['301–400',281900],['401–500',337900],['501–650',412900],['651–800',504900],['801–1.000',616900],['1.001–1.200',665900],['1.201–1.400',718900],['1.401–1.600',775900],['1.601–1.800',838900],['1.801–2.000',904900]];
+const TOT_NOW = [217900,236900,258900,269900,374900,388900,404900,441900,466900,604900,652900,716900,794900,948900,1024900,1105900,1192900,1288900,1390900];
+const citNow = i => i < 4 ? 130000 : i < 9 ? 180000 : i < 13 ? 250000 : [250000,270000,291000,314000,339000,366000][i - 13];
+const citNew = i => i < 4 ? 79900 : i < 9 ? 119900 : i < 11 ? 169900 : i < 14 ? 199900 : 229900;
+const phRows = PH.map((p, i) => [p[0], p[1], citNow(i), citNew(i), TOT_NOW[i], r9((p[1] + citNew(i)) * 0.9)]);
+
+const TABS = {
+ ph: ['Propiedad horizontal', () =>
+  '<div class="scroll"><table class="stack"><thead><tr><th>Unidades</th><th class="r">COMBO Contable + Admin</th><th class="r">Citofonía hoy</th><th class="r">Citofonía propuesta</th><th class="r">CODI Total hoy</th><th class="r">CODI Total propuesto</th></tr></thead><tbody>' +
+  phRows.map(r => '<tr><td>' + r[0] + '</td><td class="r">' + $(r[1]) + '</td><td class="r">' + $(r[2]) + '</td><td class="r"><b>' + $(r[3]) + '</b></td><td class="r">' + $(r[4]) + '</td><td class="r"><b>' + $(r[5]) + '</b></td></tr>').join('') +
+  '</tbody></table></div><p class="note">COMBO = lista de octubre, sin cambio. CODI Total propuesto = COMBO + citofonía con 10 % de descuento, e incluye parqueadero de visitantes, informe de gestión, proyectos de inversión y calendario tributario. Módulo contable solo o administrativo solo: lista de octubre. Más de 2.000 unidades: cotizar.</p>' +
+  '<div class="rules"><div><b>Administradoras (Plan Administradoras)</b><p>Desde el 5.º conjunto: 35 % sobre el COMBO (regla actual). Incluye «Mis copropiedades»: el resumen de todos sus conjuntos en una vista.</p></div><div><b>Botón PSE</b><p>Opción A: la comisión la paga el residente al pagar ($2.900 por pago). Opción B: la paga la copropiedad, $500 por pago. Retiros: $2.500.</p><span class="was">Hoy: $200–$1.000 por pago según tamaño, siempre a cargo de la copropiedad.</span></div><div><b>Bitácora de mantenimiento</b><p>$19.900, sin cambio. Incluida en CODI Total.</p></div></div>'],
+ emp: ['Empresas y ERP', () =>
+  '<div class="scroll"><table class="stack"><thead><tr><th>Plan</th><th class="r">Mes</th><th class="r">Anual (×10)</th><th>Usuarios</th><th>Incluye</th></tr></thead><tbody>' +
+  [['Esencial',34900,'1','Contabilidad, 50 documentos/mes, calendario tributario. Nómina aparte.'],
+   ['Profesional',84900,'3','Lo anterior + 150 documentos, Nómina completa hasta 10 empleados, centro de costos, exógena, dashboard, impuestos.'],
+   ['Empresarial',149900,'5','Lo anterior + 400 documentos, Nómina completa hasta 25 (el catálogo dice 15 en un lugar y 25 en otro), inventario básico, presupuestos, hasta 3 NIT, revisoría fiscal.'],
+   ['CODI ERP ★',249900,'10','Lo anterior + los 12 módulos ERP (compras, pedidos, pagos a proveedores, aprobaciones, activos fijos, flujo de caja, legalizaciones, listas de precios y comisiones, inventario avanzado, producción, proyectos y horas, consolidación) + 1.000 documentos.'],
+   ['Corporativo',null,'A medida','Más de 3 NIT, más de 1.000 documentos o más de 100 empleados.']]
+  .map((p, i) => '<tr' + (i === 3 ? ' class="hl"' : '') + '><td><b>' + p[0] + '</b>' + (i === 3 ? ' <span class="pill t">nuevo</span>' : '') + '</td><td class="r">' + (p[1] ? $(p[1]) : 'Cotizar') + '</td><td class="r">' + (p[1] ? $(p[1] * 10) : '—') + '</td><td>' + p[2] + '</td><td>' + p[3] + '</td></tr>').join('') +
+  '</tbody></table></div><p class="note">Esencial, Profesional y Empresarial: precios de la opción B del catálogo. Referencia para CODI ERP: World Office Cloud Enterprise $182.750 al mes (solo anual, contabilidad, inventario, facturación y nómina ilimitadas); Siigo Nube Premium + Nómina PRO ≈ $324.700; Alegra Pro + Nómina Pro $389.900.</p>' +
+  '<h3 style="margin-top:22px">Paquetes ERP sueltos, sobre cualquier plan</h3><div class="scroll"><table class="stack"><thead><tr><th>Paquete</th><th>Licencias</th><th class="r">Mes</th><th>También en PH y colegios</th></tr></thead><tbody>' +
+  [['Compras y pagos','Compras, pagos a proveedores, aprobaciones, legalización de gastos',39900,'Sí'],
+   ['Ventas','Cotizaciones y pedidos, listas de precios y comisiones',29900,'No'],
+   ['Finanzas','Activos fijos, flujo de caja proyectado',29900,'Sí'],
+   ['Inventario y producción','Inventario avanzado (bodegas, lotes, seriales), producción',59900,'No'],
+   ['Proyectos y horas','Proyectos por centro de costo, horas y rentabilidad',29900,'No'],
+   ['Consolidación','Estados financieros de un grupo de empresas',59900,'No'],
+   ['Licencia suelta','Cualquiera de las anteriores, una sola',19900,'Según licencia']]
+  .map(p => '<tr><td><b>' + p[0] + '</b></td><td>' + p[1] + '</td><td class="r">' + $(p[2]) + '</td><td>' + p[3] + '</td></tr>').join('') +
+  '</tbody></table></div><p class="note">Los paquetes son 30–50 % más baratos que comprar las licencias una a una, para que el cliente termine en CODI ERP. Inventario básico ($19.900) e inventario avanzado ($39.900) siguen como en el catálogo.</p>'],
+ fe: ['Facturación electrónica', () =>
+  '<div class="scroll"><table class="stack"><thead><tr><th>Plan</th><th class="r">Documentos/mes</th><th class="r">Hoy</th><th class="r">Propuesto</th><th class="r">Por documento</th><th class="r">Colegios y ESAL</th></tr></thead><tbody>' +
+  [['Factura 15',15,14900,14900],['Factura 50',50,29900,24900],['Factura 150',150,54900,39900],['Factura 400',400,99900,59900],['Factura 1.000',1000,199900,79900],['Factura 3.000',3000,null,119900]]
+  .map(p => '<tr><td><b>' + p[0] + '</b></td><td class="r">' + p[1].toLocaleString('es-CO') + '</td><td class="r">' + (p[2] ? $(p[2]) : '—') + '</td><td class="r"><b>' + $(p[3]) + '</b></td><td class="r">' + $(p[3] / p[1]) + '</td><td class="r">' + $(p[3] * 0.85) + '</td></tr>').join('') +
+  '</tbody></table></div>' +
+  '<h3 style="margin-top:22px">Línea ilimitada por ingresos (de la propuesta del 10 de diciembre)</h3><div class="scroll"><table class="stack"><thead><tr><th>Plan</th><th>Ingresos al mes</th><th class="r">CODI</th><th class="r">Alegra</th></tr></thead><tbody>' +
+  [['Ilimitado Emprendedor','hasta $10 M',15900,17900],['Ilimitado Pyme','hasta $40 M',44900,49900],['Ilimitado Pro','hasta $180 M',89900,99900],['Ilimitado Plus','hasta $500 M',159900,179900]]
+  .map(p => '<tr><td><b>' + p[0] + '</b></td><td>' + p[1] + '</td><td class="r"><b>' + $(p[2]) + '</b></td><td class="r">' + $(p[3]) + '</td></tr>').join('') +
+  '</tbody></table></div><p class="note">Documento adicional: $300 sin bloquear al cliente. Los paquetes adicionales de la cotización (25 a 250 documentos) siguen y no vencen. La firma digital va incluida: CODI es proveedor tecnológico.</p>'],
+ nom: ['Nómina', () =>
+  '<div class="scroll"><table class="stack"><thead><tr><th>Rango</th><th>Empleados</th><th class="r">Liquidación sola propuesta</th><th class="r">Electrónica sola propuesta</th><th class="r">Completa hoy</th><th class="r">Completa propuesta</th></tr></thead><tbody>' +
+  [['Nano','1–3',19900,12900,27900,27900],['Micro','4–10',34900,19900,44900,44900],['Pequeña','11–25',54900,34900,79900,69900],['Mediana','26–50',69900,54900,119900,89900],['Grande','51–100',84900,69900,149900,109900],['Grande Plus','101–200',114900,89900,229900,149900],['Corporativa 500','201–500',154900,119900,'319.900–409.900',199900],['Corporativa 1.000','501–1.000',229900,179900,'539.900–669.900',299900],['Corporativa 1.500','1.001–1.500',299900,249900,899900,399900]]
+  .map(p => '<tr><td><b>' + p[0] + '</b></td><td>' + p[1] + '</td><td class="r">' + $(p[2]) + '</td><td class="r">' + $(p[3]) + '</td><td class="r">' + (typeof p[4] === 'number' ? $(p[4]) : '$' + p[4]) + '</td><td class="r"><b>' + $(p[5]) + '</b></td></tr>').join('') +
+  '</tbody></table></div><p class="note">Nómina completa incluye el portal del empleado (vacaciones con firma, desprendibles, certificados, horas extra): Aleluya, Loggro y Buk lo incluyen; Helisa lo cobra $125.000 al mes. Electrónica sola: hasta 100 empleados, igual que hoy; de 101 en adelante baja frente al catálogo, que tiene más rangos (201–350, 351–500, 501–750, 751–1.000). Liquidación sola baja desde 11 empleados. Colegios y ESAL: 15 % menos.</p>'],
+ cont: ['Contadores y revisores', () =>
+  '<div class="scroll"><table class="stack"><thead><tr><th>Plan</th><th class="r">Mes</th><th>Qué incluye</th></tr></thead><tbody>' +
+  [['Contador Base <span class="pill t">nuevo</span>',49900,'Contabilidad nivel Profesional de empresas ilimitadas, 2 usuarios del despacho, calendario tributario. Sin documentos: cada empresa compra su facturación y nómina con 20 % de descuento.'],
+   ['Contador Plus 5 a 200','149.900 a 2.399.900','El plan Contadores del catálogo, sin cambio: bolsa compartida de documentos, más usuarios y nómina en bolsa.'],
+   ['Impuestos para contadores',null,'+$5.000 por empresa al mes: IVA, renta, exógena y papeles de trabajo en cada empresa.'],
+   ['Plan Revisor fiscal <span class="pill t">nuevo</span>',149900,'Revisoría fiscal (Benford, pruebas a asientos, criterios, informes firmados) en hasta 10 empresas o copropiedades. Empresa adicional: $12.900.']]
+  .map(p => '<tr><td><b>' + p[0] + '</b></td><td class="r">' + (typeof p[1] === 'number' ? $(p[1]) : p[1] ? '$' + p[1] : '—') + '</td><td>' + p[2] + '</td></tr>').join('') +
+  '</tbody></table></div><p class="note">Referencia: Siigo Contador ilimitado $535.900 al año, Aliaddo $480.000 al año (hasta 99 empresas), Helisa Cloud Contador $45.000 por usuario al mes. Ninguno incluye documentos.</p>']
+};
+let cur = (location.hash.match(/^#lista-(\w+)/) || [])[1] || 'ph';
+const renderTab = () => {
+  document.getElementById('tabs').innerHTML = Object.entries(TABS).map(([k, t]) => '<button type="button" data-k="' + k + '" aria-pressed="' + (k === cur) + '">' + t[0] + '</button>').join('');
+  document.getElementById('tab').innerHTML = TABS[cur][1]();
+};
+document.getElementById('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cur = b.dataset.k; renderTab(); });
+renderTab();
+
+// ---------- Módulos nuevos ----------
+const MODS = [
+ ['Impuestos: IVA, renta, exógena, papeles de trabajo','Empresas, contadores','Incluido en Profesional, Empresarial y ERP; $29.900 en Esencial; +$5.000 por empresa en planes de contador','Siigo y Alegra no lo venden aparte; es la razón para subir de Esencial a Profesional.'],
+ ['Calendario tributario','Todos','Gratis en todos los planes','Gancho de venta: le recuerda al cliente cada vencimiento.'],
+ ['Revisoría fiscal (Benford, pruebas, criterios, firmas)','Revisores fiscales, PH, empresas','$29.900 por empresa; incluido en Empresarial y ERP; Plan Revisor $149.900 (10 empresas)','El comprador es el revisor fiscal, que lleva muchas empresas.'],
+ ['Informe de gestión para la asamblea','PH','Incluido en CODI Total; suelto $19.900 (hasta 100 u), $29.900 (101–300), $39.900 (más de 300)','Ahorra días de trabajo al administrador antes de cada asamblea.'],
+ ['Mis copropiedades (resumen de todos los conjuntos)','Administradoras','Gratis en el Plan Administradoras (2 o más conjuntos en CODI)','Sirve para retener a la administradora: le muestra todo su portafolio en CODI.'],
+ ['Recupera (cobro de cartera por etapas)','PH','Etapas preventiva y administrativa: incluidas. Prejurídica: 10 % de lo recaudado. Jurídica: honorarios de los abogados de CODI (15–20 % de lo recaudado)','Por éxito: la copropiedad no paga si no se recupera. Validar con los abogados si el honorario puede trasladarse al deudor según el reglamento.'],
+ ['Proyectos de inversión (cotizaciones, VPN, TIR, costo a 10 años)','PH, empresas','Incluido en CODI Total y CODI ERP; suelto $29.900','Ayuda al consejo a decidir obras y compras grandes.'],
+ ['Vivienda turística (reservas, prerregistro de huéspedes, portería, TRA/SIRE)','PH con apartamentos turísticos','$9.900 por apartamento turístico al mes, mínimo $49.900','Lo paga la copropiedad o se traslada al propietario que alquila. Sin referencia de mercado verificada en Colombia.'],
+ ['SG-SST (estándares mínimos, plan anual, matriz de peligros)','Empresas, PH con empleados','1–10 empleados $29.900; 11–50 $49.900; 51–200 $79.900; más de 200 cotizar','Sin precio público comparable verificado; revisar con 2 o 3 proveedores de SG-SST antes de publicar.'],
+ ['Portal del empleado (vacaciones, desprendibles, certificados, horas extra)','Empresas','Incluido en Nómina completa; con nómina electrónica sola, $1.500 por empleado al mes (mínimo $19.900)','Aleluya, Loggro y Buk lo incluyen; Helisa lo cobra $125.000 al mes hasta 50 empleados.'],
+ ['Asistente de IA en el panel','Todos','Incluido desde Profesional y en CODI Total con un tope de uso al mes; consultas adicionales por bolsas','Tiene costo por consulta: definir el tope cuando se mida el consumo real.'],
+ ['Asistente de PQRS con IA','PH','$29.900 (hasta 100 u), $49.900 (101–300), $69.900 (más de 300)','Responde las PQRS del residente solo; Propiedata vende algo parecido en su plan Copiloto ($990.000 al mes).'],
+ ['Compras, pagos a proveedores, aprobaciones, legalización de gastos','Empresas, PH, colegios','Paquete Compras y pagos $39.900; incluido en CODI ERP','4 licencias ERP.'],
+ ['Activos fijos y flujo de caja proyectado','Empresas, PH, colegios','Paquete Finanzas $29.900; incluido en CODI ERP','2 licencias ERP.'],
+ ['Cotizaciones y pedidos, listas de precios y comisiones','Empresas','Paquete Ventas $29.900; incluido en CODI ERP','2 licencias ERP.'],
+ ['Inventario avanzado y producción','Empresas','Paquete Inventario y producción $59.900; incluido en CODI ERP','2 licencias ERP.'],
+ ['Proyectos y horas','Empresas de servicios','Paquete $29.900; incluido en CODI ERP','1 licencia ERP.'],
+ ['Consolidación de grupos de empresas','Grupos empresariales','$59.900 por grupo; incluido en CODI ERP','1 licencia ERP.']
+];
+document.getElementById('mods').innerHTML = '<thead><tr><th>Módulo</th><th>Para quién</th><th>Cómo se cobra</th><th>Por qué</th></tr></thead><tbody>' +
+  MODS.map(m => '<tr><td><b>' + esc(m[0]) + '</b> ' + (/^Asistente/.test(m[0]) ? '<span class="pill">ya existe</span>' : '<span class="pill t">en pruebas</span>') + '</td><td>' + esc(m[1]) + '</td><td>' + esc(m[2]) + '</td><td>' + esc(m[3]) + '</td></tr>').join('') + '</tbody>';
+
+const RULES = [
+ ['Una sola lista', 'La de octubre para PH y el catálogo para empresas, con los cambios de esta página. Todo con IVA incluido.', 'Hoy: dos listas de PH y la de PH no dice si incluye IVA.'],
+ ['Prueba gratis', '30 días en PH (el arranque toma más) y 15 días con 10 documentos en empresas, sin tarjeta.', 'Hoy: 30 días en las cotizaciones y 15 en el catálogo.'],
+ ['Pago anual', 'Paga 10 meses y usa 12 en todos los productos. Precio congelado 12 meses y renovación al mismo precio.', 'Siigo y Alegra suben a precio de lista al renovar.'],
+ ['Documentos sin usar', 'Pasan al mes siguiente, máximo un mes de cupo. Los paquetes adicionales no vencen.', 'Hoy: una cotización dice que no se acumulan y la propuesta del 10 de diciembre dice que sí.'],
+ ['Contadores y administradoras', 'Contadores: Contador Base o Contador Plus, y 20 % en la facturación y nómina de sus empresas. Administradoras: 35 % desde el 5.º conjunto con Mis copropiedades.', 'Hoy: 20 %, 35 % y plan Contadores al mismo tiempo.'],
+ ['Referidos', 'Bono de cierre + 10 % recurrente durante 12 meses, igual en todas las líneas.', 'Hoy: «bono + 10 %» en PH y 20 % recurrente en la propuesta de facturación.'],
+ ['Descuento del asesor', 'Hasta 10 % sin aprobación; más, con gerencia. No se suma al descuento anual.', ''],
+ ['Sin permanencia', 'Subir de plan en cualquier momento, con prorrateo; bajar en el siguiente ciclo.', '']
+];
+document.getElementById('rules').innerHTML = RULES.map(r => '<div><b>' + esc(r[0]) + '</b><p>' + esc(r[1]) + '</p>' + (r[2] ? '<span class="was">' + esc(r[2]) + '</span>' : '') + '</div>').join('');
+
+document.getElementById('todo').innerHTML = [
+ 'Medir el costo real por documento electrónico y por consulta de IA: los precios propuestos de Factura 1.000 ($80 por documento) y del asistente dependen de eso.',
+ 'Decidir si se retira la lista de febrero y qué pasa con los clientes que la pagan.',
+ 'Validar con los abogados los porcentajes de Recupera y si el honorario se puede cobrar al deudor.',
+ 'Confirmar con producto qué funciones marcadas «(confirmar)» en el catálogo ya están en producción.',
+ 'Pedir cotización a 2 o 3 proveedores de SG-SST y de registro de huéspedes para validar esos dos precios.',
+ 'Definir el orden en que los módulos nuevos pasan de pruebas a producción: ninguno se puede vender antes.',
+ 'Para cobrar por documento o por ingresos hace falta desarrollo: hoy CODI no cuenta los documentos por cliente ni avisa cuando se acerca al cupo.',
+ 'Revisar los precios de la competencia cada trimestre.'
+].map(t => '<li>' + esc(t) + '</li>').join('');
+
+const SRC = [
+ ['Alegra facturación','https://www.alegra.com/colombia/facturacion-electronica/precios/'],['Alegra contabilidad','https://www.alegra.com/colombia/contabilidad/precios/'],['Alegra nómina','https://www.alegra.com/colombia/precios/'],
+ ['Siigo','https://www.siigo.com/precios-siigo/'],['Siigo nómina','https://www.siigo.com/nomina-electronica/'],['Dataico','https://www.dataico.com/planes-y-precios'],
+ ['Loggro','https://loggro.com/pymes/planes/'],['World Office Cloud','https://worldoffice.com.co/planes-cloud.html'],['World Office escritorio','https://worldoffice.com.co/planes-escritorio.html'],
+ ['Helisa','https://helisa.com/producto/cloud-propiedad-horizontal-colegios/'],['Helisa nómina','https://helisa.com/producto/cloud-nomina/'],['Helisa contador','https://helisa.com/plan-helisa-contador-cloud/'],
+ ['ContaPyme','https://www.contapyme.com/planes/empresas'],['Aliaddo','https://aliaddo.com/precios/software-contable/'],['Aliaddo contador','https://aliaddo.com/precios/plan-contador/'],
+ ['Aleluya','https://aleluya.com/precios'],['Buk','https://www.buk.co/precios'],['Defontana','https://www.defontana.com/co/software-recursos-humanos'],
+ ['Propiedata','https://www.propiedata.com/precios-plataforma'],['SIPHO','https://sipho.com.co/'],['Portea','https://www.portea.com.co/precios'],
+ ['Vecindapp','https://vecindapp.com.co/precios/software-para-propiedad-horizontal'],['Kovive360','https://kovive360.com/'],['VeciiApp','https://www.veciiapp.com/'],
+ ['ConjuntosApp','https://conjuntosapp.co/precios'],['Civio','https://www.micivio.com/'],['Costos PSE (blog de Siigo)','https://www.siigo.com/blog/contabilidad-finanzas/pse-pagos-seguros-en-linea-colombia/']
+];
+document.getElementById('src').innerHTML = SRC.map(s => '<div><a href="' + s[1] + '" rel="noopener">' + esc(s[0]) + '</a></div>').join('') +
+ '<p class="note" style="column-span:all">Notas: el precio mensual de Propiedata Premium se dedujo de su oferta anual. El de Buk se calculó con su calculadora pública. VeciiApp con citofonía para 300 apartamentos = $556 por apartamento según su tabla anual. Los competidores que solo cobran anual se muestran como equivalente mensual.</p>';
+}
+</script>
+</body>
+</html>
