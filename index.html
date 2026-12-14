@@ -82,6 +82,45 @@ tr.hl td{background:color-mix(in srgb,var(--mag) 7%,transparent)}
 ul.todo{padding-left:1.2em}ul.todo li{margin:.4em 0}
 .src{font-size:13.5px;color:var(--dim);columns:2 22em}
 .src a{color:inherit;overflow-wrap:anywhere}
+
+.cq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;margin-top:20px;align-items:start}
+@media(max-width:980px){.cq{grid-template-columns:minmax(0,1fr)}}
+.form{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.form fieldset{border:0;padding:0;margin:0 0 14px}
+.form legend{font:700 15px "Red Hat Display",sans-serif;margin-bottom:6px}
+.f2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11em),1fr));gap:10px}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--dim)}
+.form label.ck{flex-direction:row;align-items:center;gap:8px;color:var(--ink);min-height:36px}
+.form input[type=number],.form select{font:16px "Red Hat Text",sans-serif;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.form input[type=checkbox]{width:20px;height:20px;accent-color:var(--band)}
+.form input:focus-visible,.form select:focus-visible{outline:3px solid var(--mag);outline-offset:1px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.presets button{font:600 14px "Red Hat Text",sans-serif;min-height:44px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+.presets button:focus-visible{outline:3px solid var(--mag)}
+.doc{background:#fff;color:#0b1630;border:1px solid #d5dbe7;border-radius:6px;box-shadow:0 10px 30px rgba(11,31,75,.12);padding:clamp(18px,3vw,34px);font-size:15px}
+.doc .dh{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:3px solid #0b1f4b;padding-bottom:12px}
+.doc .logo{font:800 26px "Red Hat Display",sans-serif;color:#0b1f4b;letter-spacing:.02em}
+.doc .logo small{display:block;font:500 13px "Red Hat Text",sans-serif;color:#525d75;letter-spacing:0}
+.doc .meta{text-align:right;font-size:13px;color:#525d75}
+.doc h4{font:700 16px "Red Hat Display",sans-serif;margin:18px 0 6px;color:#0b1f4b}
+.doc table{font-size:14px}
+.doc th{background:#f2f4f9;color:#0b1630}
+.doc td,.doc th{border-bottom:1px solid #e3e7ef}
+.doc .tot td{font-weight:700;border-top:2px solid #0b1f4b;border-bottom:0}
+.doc .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5em),1fr));gap:12px;margin-top:14px}
+.doc .big div{background:#f2f4f9;border-radius:8px;padding:10px 12px}
+.doc .big b{display:block;font:800 24px "Red Hat Display",sans-serif;color:#0b1f4b}
+.doc .big span{font-size:13px;color:#525d75}
+.doc .big .pick{background:#0b1f4b}.doc .big .pick b,.doc .big .pick span{color:#fff}
+.doc ul{margin:4px 0 0;padding-left:1.2em}.doc li{margin:.2em 0}
+.doc .alt{font-size:13px;color:#525d75;margin-top:10px}
+.doc .sign{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px;font-size:13px;color:#525d75}
+.doc .sign div{border-top:1px solid #9aa3b5;padding-top:6px}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:14px;margin-top:16px}
+.qs div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.qs h3{font-size:17px}
+.qs ul{margin:0;padding-left:1.15em;font-size:15px}.qs li{margin:.3em 0}
+.qs li i{color:var(--dim);font-style:normal;font-size:13.5px;display:block}
 footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1px solid var(--line)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--dim);font-weight:600;white-space:normal}.stack td:empty{display:none}.row{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -92,7 +131,7 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
 <header>
   <div class="in">
     <h1>CODI ya es más barato en propiedad horizontal y contabilidad. Perdemos en facturación de alto volumen, en nómina grande y en los adicionales de PH.</h1>
-    <p>Revisamos las cinco listas de precios que se usan hoy, las comparamos con los precios públicos de 25 competidores en Colombia (leídos el 14 de diciembre de 2026) y armamos la lista de CODI como ERP, con los 22 módulos nuevos que están en pruebas.</p>
+    <p>Tomamos la lista de PH de octubre, el catálogo de productos y las cotizaciones de facturación y nómina, los comparamos con los precios públicos de 25 competidores en Colombia (leídos el 14 de diciembre de 2026) y armamos la lista de CODI como ERP, con los 22 módulos nuevos que están en pruebas.</p>
     <div class="kpis" id="kpis"></div>
   </div>
 </header>
@@ -102,6 +141,7 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
   <a href="#mejorar">Qué mejorar</a>
   <a href="#lista">Lista de precios ERP</a>
   <a href="#nuevos">Módulos nuevos</a>
+  <a href="#cotizaciones">Cotizaciones</a>
   <a href="#reglas">Reglas comunes</a>
   <a href="#pendientes">Antes de publicar</a>
   <a href="#fuentes">Fuentes</a>
@@ -119,7 +159,7 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
 <section id="mejorar" class="soft">
   <div class="in">
     <h2>Qué debemos mejorar</h2>
-    <p>En orden de impacto. Los primeros tres son de precio; los demás son de cómo vendemos.</p>
+    <p>En orden de impacto. Los primeros dos son de precio; los demás son de cómo vendemos.</p>
     <ol class="fix" id="fix"></ol>
   </div>
 </section>
@@ -127,7 +167,7 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
 <section id="lista">
   <div class="in">
     <h2>Lista de precios propuesta: CODI ERP 2026</h2>
-    <p>Precios mensuales en pesos, IVA incluido. Pago anual: paga 10 meses y usa 12. La base de propiedad horizontal es la lista de octubre; lo que cambia frente a hoy está marcado en la columna «Hoy».</p>
+    <p>Precios mensuales en pesos, IVA incluido. Pago anual: paga 10 meses y usa 12. Todo parte de los precios de octubre; donde proponemos un cambio, la columna «Hoy» muestra el precio de octubre.</p>
     <div class="tabs" id="tabs" role="group" aria-label="Línea de producto"></div>
     <div id="tab"></div>
   </div>
@@ -141,7 +181,51 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
   </div>
 </section>
 
-<section id="reglas">
+<section id="cotizaciones">
+  <div class="in">
+    <h2>Cotizaciones: qué preguntar y cómo se ven</h2>
+    <p>Una cotización buena sale de diez minutos de preguntas. Con las respuestas, el cotizador de abajo arma la cotización con el plan más barato para el caso del cliente y muestra qué incluye. Usa los precios propuestos de esta página, que parten de los de octubre.</p>
+    <h3 style="margin-top:24px">Qué preguntar para una cotización empresarial</h3>
+    <div class="qs" id="qs"></div>
+    <h3 style="margin-top:30px">Cotizador</h3>
+    <div class="cq">
+      <form class="form" id="qf" autocomplete="off">
+        <div class="presets" id="presets" aria-label="Ejemplos"></div>
+        <fieldset><legend>Cliente</legend><div class="f2">
+          <label>Tipo<select id="q_tipo"><option value="emp">Empresa</option><option value="col">Colegio o ESAL</option><option value="ph">Propiedad horizontal</option></select></label>
+          <label>Pago<select id="q_pago"><option value="m">Mensual</option><option value="a">Anual (paga 10, usa 12)</option></select></label>
+        </div></fieldset>
+        <fieldset id="g_ph"><legend>Copropiedad</legend><div class="f2">
+          <label>Unidades<input type="number" id="q_uni" min="1" max="2000" value="120"></label>
+          <label>Apartamentos turísticos<input type="number" id="q_tur" min="0" value="0"></label>
+          <label class="ck"><input type="checkbox" id="q_cit">Citofonía digital</label>
+          <label class="ck"><input type="checkbox" id="q_pqrs">Asistente de PQRS con IA</label>
+          <label class="ck"><input type="checkbox" id="q_inf">Informe de gestión</label>
+          <label class="ck"><input type="checkbox" id="q_adm">5.º conjunto o más de la administradora</label>
+        </div></fieldset>
+        <fieldset id="g_emp"><legend>Empresa</legend><div class="f2">
+          <label>Documentos electrónicos al mes<input type="number" id="q_doc" min="0" value="250"></label>
+          <label>Empleados<input type="number" id="q_emp" min="0" value="18"></label>
+          <label>Usuarios<input type="number" id="q_usr" min="1" value="4"></label>
+          <label>Empresas o NIT<input type="number" id="q_nit" min="1" value="1"></label>
+        </div>
+        <div class="f2" style="margin-top:8px">
+          <label class="ck"><input type="checkbox" id="q_inv">Inventario básico</label>
+          <label class="ck"><input type="checkbox" id="q_imp">Impuestos</label>
+          <label class="ck"><input type="checkbox" id="q_rev">Revisoría fiscal</label>
+          <label class="ck"><input type="checkbox" id="q_sst">SG-SST</label>
+          <label class="ck"><input type="checkbox" id="q_pi">Proyectos de inversión</label>
+        </div>
+        <p class="note" style="margin:10px 0 4px">Paquetes ERP</p>
+        <div class="f2" id="q_erp"></div></fieldset>
+      </form>
+      <div class="doc" id="qdoc" aria-live="polite"></div>
+    </div>
+    <p class="note" style="margin-top:10px">Ejemplos con datos de muestra. Los precios son la propuesta de esta página y no están aprobados.</p>
+  </div>
+</section>
+
+<section id="reglas" class="soft">
   <div class="in">
     <h2>Reglas iguales para todos los productos</h2>
     <p>Hoy cada documento tiene reglas distintas. Estas reemplazan a todas.</p>
@@ -149,17 +233,17 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
   </div>
 </section>
 
-<section id="pendientes" class="soft">
+<section id="pendientes">
   <div class="in">
     <h2>Antes de publicar estos precios</h2>
     <ul class="todo" id="todo"></ul>
   </div>
 </section>
 
-<section id="fuentes">
+<section id="fuentes" class="soft">
   <div class="in">
     <h2>Fuentes</h2>
-    <p class="note">Documentos de CODI revisados: Tarifas 2026 Multiusuarios (versión febrero), Tarifas 2026 Nuevos PH (octubre), Catálogo de productos y líneas de negocio (6 de octubre), Cotización Facturación Electrónica 2026 y Cotización Nómina Electrónica 2026. Precios de la competencia leídos en sus páginas el 14 de diciembre de 2026; cambian sin aviso y conviene revisarlos cada trimestre.</p>
+    <p class="note">Documentos de CODI revisados: Tarifas 2026 Nuevos PH (octubre), Catálogo de productos y líneas de negocio (6 de octubre), Cotización Facturación Electrónica 2026 y Cotización Nómina Electrónica 2026. Precios de la competencia leídos en sus páginas el 14 de diciembre de 2026; cambian sin aviso y conviene revisarlos cada trimestre.</p>
     <div class="src" id="src" style="margin-top:12px"></div>
   </div>
 </section>
@@ -183,16 +267,15 @@ document.getElementById('kpis').innerHTML = [
 // [título, caso, veredicto, filas [nombre, nota, precio, tipo: us|new|them], conclusión]
 const CMP = [
  ['PH de 100 apartamentos', 'Contabilidad + administración + app de residentes', 'win', [
-   ['CODI COMBO (octubre)', 'tramo 76–100', 97900, 'us'],
-   ['CODI COMBO (febrero)', 'lista que aún circula', 119900, 'us'],
+   ['CODI COMBO', 'tramo 76–100', 97900, 'us'],
    ['VeciiApp Pro', 'contabilidad básica', 95833, 'them'],
    ['Civio', 'ejemplo de su página', 125000, 'them'],
    ['SIPHO Contabilidad + App', '', 156500, 'them'],
    ['Helisa Cloud PH', 'solo contabilidad', 226800, 'them'],
    ['Propiedata Premium', 'anual; incluye citofonía', 441667, 'them']],
-  'Con la lista de octubre solo VeciiApp es más barato, y su contabilidad es más básica.'],
+  'Solo VeciiApp es más barato, y su contabilidad es más básica.'],
  ['PH de 300 apartamentos con citofonía', 'Todo incluido: contabilidad, administración, app y citofonía', 'lose', [
-   ['CODI Total (octubre)', 'tramo 251–300, con parqueadero', 466900, 'us'],
+   ['CODI Total', 'tramo 251–300, con parqueadero', 466900, 'us'],
    ['CODI Total propuesto', 'citofonía nueva, parqueadero incluido', 319900, 'new'],
    ['SIPHO Todo incluido', '', 417500, 'them'],
    ['Propiedata Premium', 'anual', 441667, 'them'],
@@ -257,7 +340,6 @@ document.getElementById('cmp').innerHTML = CMP.map(c => {
 }).join('');
 
 const FIX = [
- ['Una sola lista de precios para PH', 'Hoy circulan dos: la de febrero (COMBO de 76–100 apartamentos a $119.900) y la de octubre ($97.900). Un asesor puede cotizar 20 % más caro sin saberlo.', 'Dejar la de octubre como única y retirar la de febrero. A los clientes que pagan la de febrero, mantenerles el precio hasta su renovación.'],
  ['Bajar los adicionales de PH', 'Citofonía ($130.000 a $250.000) y parqueadero de visitantes ($90.000 a $250.000) cuestan más que el COMBO mismo. Kovive360, VeciiApp y Vecindapp incluyen visitantes y cobran la citofonía mucho más barata.', 'Citofonía entre $79.900 y $199.900; parqueadero de visitantes incluido en el módulo administrativo. CODI Total queda 20–30 % por debajo de SIPHO y Propiedata.'],
  ['Facturación y nómina para clientes grandes', 'Factura 1.000 cuesta $200 por documento contra $65–100 en Loggro y Alegra. Nómina completa de 51 a 100 empleados cuesta $149.900 contra $116.869 de Siigo PRO, que es ilimitado.', 'Bajar los tramos altos de facturación y sumar la línea ilimitada por ingresos; ponerle techo a la nómina desde 50 empleados.'],
  ['Corregir las comparaciones de las cotizaciones', 'La cotización de facturación compara contra el plan de contabilidad de Alegra ($674.100), no contra su plan de solo facturación ($161.100 al año). El catálogo dice que Siigo cobra $1.869.900 «para 100 empleados»: es el precio de lista de Nómina PRO con empleados ilimitados. La lista de PH dice que la competencia cobra $1.500–$2.000 por apartamento y que la competencia sin nube cobra $500.000 fijos: no hay fuente y el mercado real está entre $390 y $4.400.', 'Reemplazar esas tablas por las de esta página. Si un cliente revisa la comparación y no le cuadra, perdemos la venta.'],
@@ -281,7 +363,7 @@ const TABS = {
  ph: ['Propiedad horizontal', () =>
   '<div class="scroll"><table class="stack"><thead><tr><th>Unidades</th><th class="r">COMBO Contable + Admin</th><th class="r">Citofonía hoy</th><th class="r">Citofonía propuesta</th><th class="r">CODI Total hoy</th><th class="r">CODI Total propuesto</th></tr></thead><tbody>' +
   phRows.map(r => '<tr><td>' + r[0] + '</td><td class="r">' + $(r[1]) + '</td><td class="r">' + $(r[2]) + '</td><td class="r"><b>' + $(r[3]) + '</b></td><td class="r">' + $(r[4]) + '</td><td class="r"><b>' + $(r[5]) + '</b></td></tr>').join('') +
-  '</tbody></table></div><p class="note">COMBO = lista de octubre, sin cambio. CODI Total propuesto = COMBO + citofonía con 10 % de descuento, e incluye parqueadero de visitantes, informe de gestión, proyectos de inversión y calendario tributario. Módulo contable solo o administrativo solo: lista de octubre. Más de 2.000 unidades: cotizar.</p>' +
+  '</tbody></table></div><p class="note">COMBO = precio de octubre, sin cambio. CODI Total propuesto = COMBO + citofonía con 10 % de descuento, e incluye parqueadero de visitantes, informe de gestión, proyectos de inversión y calendario tributario. Módulo contable solo o administrativo solo: lista de octubre. Más de 2.000 unidades: cotizar.</p>' +
   '<div class="rules"><div><b>Administradoras (Plan Administradoras)</b><p>Desde el 5.º conjunto: 35 % sobre el COMBO (regla actual). Incluye «Mis copropiedades»: el resumen de todos sus conjuntos en una vista.</p></div><div><b>Botón PSE</b><p>Opción A: la comisión la paga el residente al pagar ($2.900 por pago). Opción B: la paga la copropiedad, $500 por pago. Retiros: $2.500.</p><span class="was">Hoy: $200–$1.000 por pago según tamaño, siempre a cargo de la copropiedad.</span></div><div><b>Bitácora de mantenimiento</b><p>$19.900, sin cambio. Incluida en CODI Total.</p></div></div>'],
  emp: ['Empresas y ERP', () =>
   '<div class="scroll"><table class="stack"><thead><tr><th>Plan</th><th class="r">Mes</th><th class="r">Anual (×10)</th><th>Usuarios</th><th>Incluye</th></tr></thead><tbody>' +
@@ -358,7 +440,7 @@ document.getElementById('mods').innerHTML = '<thead><tr><th>Módulo</th><th>Para
   MODS.map(m => '<tr><td><b>' + esc(m[0]) + '</b> ' + (/^Asistente/.test(m[0]) ? '<span class="pill">ya existe</span>' : '<span class="pill t">en pruebas</span>') + '</td><td>' + esc(m[1]) + '</td><td>' + esc(m[2]) + '</td><td>' + esc(m[3]) + '</td></tr>').join('') + '</tbody>';
 
 const RULES = [
- ['Una sola lista', 'La de octubre para PH y el catálogo para empresas, con los cambios de esta página. Todo con IVA incluido.', 'Hoy: dos listas de PH y la de PH no dice si incluye IVA.'],
+ ['Precios de octubre', 'La lista de PH de octubre y el catálogo de octubre para empresas, con los cambios de esta página. Todo con IVA incluido.', 'Hoy la lista de PH no dice si incluye IVA.'],
  ['Prueba gratis', '30 días en PH (el arranque toma más) y 15 días con 10 documentos en empresas, sin tarjeta.', 'Hoy: 30 días en las cotizaciones y 15 en el catálogo.'],
  ['Pago anual', 'Paga 10 meses y usa 12 en todos los productos. Precio congelado 12 meses y renovación al mismo precio.', 'Siigo y Alegra suben a precio de lista al renovar.'],
  ['Documentos sin usar', 'Pasan al mes siguiente, máximo un mes de cupo. Los paquetes adicionales no vencen.', 'Hoy: una cotización dice que no se acumulan y la propuesta del 10 de diciembre dice que sí.'],
@@ -371,7 +453,6 @@ document.getElementById('rules').innerHTML = RULES.map(r => '<div><b>' + esc(r[0
 
 document.getElementById('todo').innerHTML = [
  'Medir el costo real por documento electrónico y por consulta de IA: los precios propuestos de Factura 1.000 ($80 por documento) y del asistente dependen de eso.',
- 'Decidir si se retira la lista de febrero y qué pasa con los clientes que la pagan.',
  'Validar con los abogados los porcentajes de Recupera y si el honorario se puede cobrar al deudor.',
  'Confirmar con producto qué funciones marcadas «(confirmar)» en el catálogo ya están en producción.',
  'Pedir cotización a 2 o 3 proveedores de SG-SST y de registro de huéspedes para validar esos dos precios.',
@@ -393,6 +474,130 @@ const SRC = [
 ];
 document.getElementById('src').innerHTML = SRC.map(s => '<div><a href="' + s[1] + '" rel="noopener">' + esc(s[0]) + '</a></div>').join('') +
  '<p class="note" style="column-span:all">Notas: el precio mensual de Propiedata Premium se dedujo de su oferta anual. El de Buk se calculó con su calculadora pública. VeciiApp con citofonía para 300 apartamentos = $556 por apartamento según su tabla anual. Los competidores que solo cobran anual se muestran como equivalente mensual.</p>';
+// ---------- Cotizaciones ----------
+const QS = [
+ ['La empresa', [['Razón social, NIT y ciudad', ''], ['Actividad y tipo de sociedad', 'S.A.S., ESAL, colegio, régimen simple'], ['Responsabilidades tributarias', 'Responsable de IVA, gran contribuyente, autorretenedor; sale en el RUT'], ['Cuántas empresas o NIT maneja', 'Más de una: Empresarial o CODI ERP, o consolidación'], ['Quién lleva la contabilidad', 'Interna o contador externo; si es contador, ofrecer el plan Contador']]],
+ ['Facturación', [['Facturas al mes, promedio y en el mes más alto', 'Define el plan; temporadas = paquetes adicionales'], ['Ventas al mes', 'Para comparar con la línea ilimitada por ingresos'], ['Notas crédito, documento soporte, POS', 'Todos cuentan como documento'], ['Con quién factura hoy y cuándo se le vence', 'Si muestra su factura, se le iguala el precio 12 meses'], ['Si recibe facturas de proveedores por correo', 'Recepción y eventos RADIAN']]],
+ ['Nómina y personal', [['Empleados activos y tipo de contrato', 'Aprendices y contratistas; define el rango'], ['Pago mensual o quincenal', ''], ['Si hoy liquida en otro sistema o en Excel', 'Nómina completa o solo la electrónica'], ['Novedades frecuentes', 'Horas extra, recargos, incapacidades, préstamos'], ['Si tiene SG-SST al día', 'Abre la venta del módulo SG-SST']]],
+ ['Operación', [['Si maneja inventario: bodegas, lotes, seriales', 'Básico o avanzado'], ['Si produce: recetas o fórmulas', 'Paquete Inventario y producción'], ['Compras con aprobación, pagos a proveedores por archivo al banco', 'Paquete Compras y pagos'], ['Vendedores con comisión, listas de precios por cliente', 'Paquete Ventas'], ['Proyectos u horas facturables, activos fijos, flujo de caja', 'Paquetes Proyectos y Finanzas']]],
+ ['Arranque', [['Usuarios y qué hace cada uno', 'Contabilidad, gerencia, ventas, talento humano'], ['Bancos que usa', 'Davivienda tiene conciliación automática'], ['Desde cuándo quiere empezar y qué hay que migrar', 'Saldos iniciales, meses de histórico, Excel o sistema'], ['Otros sistemas que se deben conectar', 'Tienda en línea, POS, API']]],
+ ['La decisión', [['Quién decide y para cuándo', ''], ['Pago mensual o anual', 'Anual: 2 meses gratis'], ['Quién lo refirió', 'Contador o aliado: comisión o descuento'], ['Qué le duele del sistema actual', 'Es el argumento de la propuesta']]]
+];
+document.getElementById('qs').innerHTML = QS.map(g => '<div><h3>' + esc(g[0]) + '</h3><ul>' + g[1].map(q => '<li>' + esc(q[0]) + (q[1] ? '<i>' + esc(q[1]) + '</i>' : '') + '</li>').join('') + '</ul></div>').join('');
+
+const PACKS = [['p_cp','Compras y pagos',39900],['p_ve','Ventas',29900],['p_fi','Finanzas',29900],['p_ip','Inventario y producción',59900],['p_pr','Proyectos y horas',29900],['p_co','Consolidación',59900]];
+document.getElementById('q_erp').innerHTML = PACKS.map(k => '<label class="ck"><input type="checkbox" id="' + k[0] + '">' + k[1] + '</label>').join('');
+
+const PH_TOP = [20,50,75,100,130,160,200,250,300,400,500,650,800,1000,1200,1400,1600,1800,2000];
+const NOM_TOP = [3,10,25,50,100,200,500,1000,1500], NOM_P = [27900,44900,69900,89900,109900,149900,199900,299900,399900];
+const nomina = e => { if (e <= 0) return 0; const i = NOM_TOP.findIndex(t => e <= t); return i < 0 ? null : NOM_P[i]; };
+const sst = e => e <= 10 ? 29900 : e <= 50 ? 49900 : e <= 200 ? 79900 : null;
+const band = (u, a) => u <= 100 ? a[0] : u <= 300 ? a[1] : a[2];
+const PLANS = [
+ {n:'Esencial', p:34900, u:1, uc:12000, d:50, ne:0, nit:1, inc:{}, txt:['Contabilidad completa con libros, estados financieros y retenciones','Facturación electrónica: 50 documentos al mes','Calendario tributario','1 usuario']},
+ {n:'Profesional', p:84900, u:3, uc:10000, d:150, ne:10, nit:1, inc:{imp:1}, txt:['Todo lo de Esencial','150 documentos al mes','Nómina completa hasta 10 empleados, con portal del empleado','Centro de costos, exógena, dashboard e impuestos','3 usuarios']},
+ {n:'Empresarial', p:149900, u:5, uc:8000, d:400, ne:25, nit:3, inc:{imp:1, inv:1, rev:1}, txt:['Todo lo de Profesional','400 documentos al mes','Nómina completa hasta 25 empleados','Inventario básico, presupuestos y revisoría fiscal','Hasta 3 empresas o NIT','5 usuarios']},
+ {n:'CODI ERP', p:249900, u:10, uc:8000, d:1000, ne:25, nit:3, inc:{imp:1, inv:1, rev:1, pi:1, erp:1}, txt:['Todo lo de Empresarial','1.000 documentos al mes','Los 12 módulos ERP: compras, pedidos, pagos, aprobaciones, activos fijos, flujo de caja, legalizaciones, listas de precios, inventario avanzado, producción, proyectos y consolidación','Proyectos de inversión','10 usuarios']}
+];
+const val = id => document.getElementById(id);
+const num = id => Math.max(0, parseInt(val(id).value, 10) || 0);
+const on = id => val(id).checked;
+
+function quoteEmp(pl, q) {
+  const L = [[pl.n + ' (plan base)', pl.p]];
+  if (q.usr > pl.u) L.push([(q.usr - pl.u) + ' usuarios adicionales', (q.usr - pl.u) * pl.uc]);
+  if (q.doc > pl.d) L.push([(q.doc - pl.d).toLocaleString('es-CO') + ' documentos adicionales ($300 c/u)', (q.doc - pl.d) * 300]);
+  if (q.emp > pl.ne) { const full = nomina(q.emp); if (full === null) return null; const base = pl.ne ? nomina(pl.ne) : 0; L.push([pl.ne ? 'Nómina: de ' + pl.ne + ' a ' + q.emp + ' empleados' : 'Nómina completa, ' + q.emp + ' empleados', full - base]); }
+  if (q.nit > pl.nit) L.push([(q.nit - pl.nit) + ' empresas o NIT adicionales (70 % del plan)', (q.nit - pl.nit) * pl.p * 0.7]);
+  if (q.inv && !pl.inc.inv && !(pl.inc.erp)) L.push(['Inventario básico', 19900]);
+  if (q.imp && !pl.inc.imp) L.push(['Impuestos', 29900]);
+  if (q.rev && !pl.inc.rev) L.push(['Revisoría fiscal', 29900]);
+  if (q.pi && !pl.inc.pi) L.push(['Proyectos de inversión', 29900]);
+  if (!pl.inc.erp) for (const k of q.packs) L.push(['Paquete ERP ' + k[1], k[2]]);
+  if (q.sst) { const v = sst(q.emp); if (v === null) return null; L.push(['SG-SST', v]); }
+  let sub = L.reduce((a, l) => a + l[1], 0);
+  if (q.col) L.push(['Descuento colegios y ESAL (15 %)', -sub * 0.15]);
+  return {L, total: L.reduce((a, l) => a + l[1], 0), plan: pl};
+}
+
+function quotePH(q) {
+  if (q.uni > 2000) return null;
+  const i = PH_TOP.findIndex(t => q.uni <= t), combo = PH[i][1], tramo = PH[i][0];
+  const L = [], inc = ['Contabilidad de propiedad horizontal con estados financieros y exógena', 'Administración: cuotas, cartera, residentes, reservas, PQRS, asambleas y comunicados', 'App de residentes', 'Calendario tributario'];
+  if (q.cit) {
+    L.push(['CODI Total, tramo ' + tramo + ' unidades', r9((combo + citNew(i)) * 0.9)]);
+    inc.push('Citofonía digital', 'Parqueadero de visitantes', 'Informe de gestión para la asamblea', 'Proyectos de inversión', 'Bitácora de mantenimiento');
+  } else {
+    L.push(['COMBO Contable + Administrativo, tramo ' + tramo + ' unidades', combo]);
+    inc.push('Parqueadero de visitantes');
+    if (q.inf) { L.push(['Informe de gestión', band(q.uni, [19900, 29900, 39900])]); inc.push('Informe de gestión para la asamblea'); }
+  }
+  if (q.adm) L.push(['Administradora, 5.º conjunto o más (35 % sobre el COMBO)', -combo * 0.35]);
+  if (q.pqrs) { L.push(['Asistente de PQRS con IA', band(q.uni, [29900, 49900, 69900])]); inc.push('Respuesta automática de PQRS con IA'); }
+  if (q.tur > 0) { L.push(['Vivienda turística, ' + q.tur + ' apartamentos', Math.max(49900, q.tur * 9900)]); inc.push('Reservas, prerregistro de huéspedes y reporte a portería'); }
+  return {L, inc, total: L.reduce((a, l) => a + l[1], 0)};
+}
+
+function lines(L) { return L.map(l => '<tr><td>' + esc(l[0]) + '</td><td class="r">' + (l[1] < 0 ? '−' + $(-l[1]) : $(l[1])) + '</td></tr>').join(''); }
+function today() { const d = new Date(); return d.getDate() + ' de ' + ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][d.getMonth()] + ' de ' + d.getFullYear(); }
+
+function renderQuote() {
+  const tipo = val('q_tipo').value, anual = val('q_pago').value === 'a';
+  val('g_ph').hidden = tipo !== 'ph'; val('g_emp').hidden = tipo === 'ph';
+  let body = '', total = 0, title = '', who = '', inc = [], onetime = [];
+  if (tipo === 'ph') {
+    const q = {uni: Math.max(1, num('q_uni')), tur: num('q_tur'), cit: on('q_cit'), pqrs: on('q_pqrs'), inf: on('q_inf'), adm: on('q_adm')};
+    const r = quotePH(q);
+    who = 'Propiedad horizontal · ' + q.uni.toLocaleString('es-CO') + ' unidades';
+    if (!r) { val('qdoc').innerHTML = head(who) + '<h4>Más de 2.000 unidades</h4><p>Cotización a la medida con gerencia comercial.</p>'; return; }
+    title = q.cit ? 'CODI Total' : 'COMBO Contable + Administrativo'; total = r.total; inc = r.inc;
+    body = '<table><thead><tr><th>Concepto</th><th class="r">Mensual</th></tr></thead><tbody>' + lines(r.L) + '</tbody></table>';
+  } else {
+    const q = {doc: num('q_doc'), emp: num('q_emp'), usr: Math.max(1, num('q_usr')), nit: Math.max(1, num('q_nit')), inv: on('q_inv'), imp: on('q_imp'), rev: on('q_rev'), sst: on('q_sst'), pi: on('q_pi'), col: tipo === 'col', packs: PACKS.filter(k => on(k[0]))};
+    who = (q.col ? 'Colegio o ESAL' : 'Empresa') + ' · ' + q.doc.toLocaleString('es-CO') + ' documentos al mes · ' + q.emp + ' empleados · ' + q.usr + ' usuarios' + (q.nit > 1 ? ' · ' + q.nit + ' NIT' : '');
+    const all = PLANS.map(pl => quoteEmp(pl, q)).filter(Boolean);
+    if (!all.length || q.emp > 1500 || q.nit > 10) { val('qdoc').innerHTML = head(who) + '<h4>Plan Corporativo</h4><p>Más de 1.500 empleados, más de 10 NIT o SG-SST para más de 200 empleados: cotización a la medida con gerencia comercial.</p>'; return; }
+    const best = all.reduce((a, b) => b.total < a.total ? b : a);
+    title = best.plan.n; total = best.total;
+    inc = best.plan.txt.concat(q.packs.length && !best.plan.inc.erp ? q.packs.map(k => 'Paquete ERP ' + k[1]) : [], q.sst ? ['SG-SST'] : []);
+    body = '<table><thead><tr><th>Concepto</th><th class="r">Mensual</th></tr></thead><tbody>' + lines(best.L) + '</tbody></table>' +
+      '<div class="big">' + all.map(o => '<div' + (o === best ? ' class="pick"' : '') + '><span>' + esc(o.plan.n) + (o === best ? ' · recomendado' : '') + '</span><b>' + $(o.total) + '</b><span>al mes con lo que necesita</span></div>').join('') + '</div>' +
+      '<p class="alt">Comparamos los cuatro planes con las necesidades del cliente y recomendamos el más barato.</p>';
+    if (q.emp > 25) onetime.push(['Carga inicial de empleados (más de 25)', 150000]);
+  }
+  const tot = '<table style="margin-top:10px"><tbody>' +
+    '<tr class="tot"><td>Total mensual (IVA incluido)</td><td class="r">' + $(total) + '</td></tr>' +
+    (anual ? '<tr><td><b>Pago anual: paga 10 meses y usa 12</b></td><td class="r"><b>' + $(total * 10) + '</b></td></tr><tr><td>Equivale al mes</td><td class="r">' + $(total * 10 / 12) + '</td></tr>' : '<tr><td>Si paga el año (10 meses)</td><td class="r">' + $(total * 10) + '</td></tr>') +
+    onetime.map(o => '<tr><td>Pago único: ' + esc(o[0]) + '</td><td class="r">' + $(o[1]) + '</td></tr>').join('') + '</tbody></table>';
+  const ph = tipo === 'ph';
+  val('qdoc').innerHTML = head(who) + '<h4>Plan recomendado: ' + esc(title) + '</h4>' + body + tot +
+    '<h4>Qué incluye</h4><ul>' + inc.map(t => '<li>' + esc(t) + '</li>').join('') + '<li>Parametrización, activación ante la DIAN y capacitación en vivo, sin costo</li><li>Soporte por WhatsApp</li></ul>' +
+    (ph ? '<h4>Recaudo</h4><ul><li>Botón PSE: la comisión la paga el residente al pagar ($2.900), o la copropiedad a $500 por pago</li><li>Recupera: cobro de cartera por etapas; la etapa prejurídica cobra 10 % de lo recuperado</li></ul>' : '') +
+    '<h4>Condiciones</h4><ul><li>Prueba gratis de ' + (ph ? 30 : 15) + ' días, sin tarjeta</li><li>Sin permanencia; cambio de plan sin penalidad</li><li>Precio congelado 12 meses y renovación al mismo precio</li><li>Cotización válida por 30 días</li></ul>' +
+    '<div class="sign"><div>Cliente o representante legal</div><div>Asesor CODI</div></div>';
+}
+function head(who) {
+  return '<div class="dh"><div class="logo">CODI<small>Cotización comercial</small></div><div class="meta">COT-2026-0142<br>' + today() + '</div></div><p style="margin:12px 0 0"><b>' + esc(who) + '</b></p>';
+}
+
+const PRESETS = [
+ ['Conjunto de 120 aptos', {q_tipo:'ph', q_pago:'a', q_uni:120, q_tur:0, q_cit:true, q_pqrs:true, q_inf:false, q_adm:false}],
+ ['Comercializadora', {q_tipo:'emp', q_pago:'m', q_doc:250, q_emp:18, q_usr:4, q_nit:1, q_inv:true, q_imp:true, q_rev:false, q_sst:false, q_pi:false, p_cp:true, p_ve:true}],
+ ['Fábrica con 2 NIT', {q_tipo:'emp', q_pago:'a', q_doc:600, q_emp:60, q_usr:8, q_nit:2, q_inv:true, q_imp:true, q_rev:true, q_sst:true, q_pi:false, p_cp:true, p_ip:true, p_fi:true}],
+ ['Colegio', {q_tipo:'col', q_pago:'a', q_doc:200, q_emp:40, q_usr:3, q_nit:1, q_inv:false, q_imp:false, q_rev:false, q_sst:true, q_pi:false}]
+];
+document.getElementById('presets').innerHTML = PRESETS.map((p, i) => '<button type="button" data-i="' + i + '">' + esc(p[0]) + '</button>').join('');
+document.getElementById('presets').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const v = PRESETS[b.dataset.i][1];
+  document.querySelectorAll('#qf input[type=checkbox]').forEach(c => c.checked = false);
+  for (const [k, x] of Object.entries(v)) { const el = val(k); if (el.type === 'checkbox') el.checked = x; else el.value = x; }
+  renderQuote();
+});
+document.getElementById('qf').addEventListener('input', renderQuote);
+document.getElementById('qf').addEventListener('submit', e => e.preventDefault());
+document.querySelector('#presets button').click();
+
 }
 </script>
 </body>
