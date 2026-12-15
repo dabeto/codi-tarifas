@@ -189,7 +189,7 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
       <div class="card">
         <span class="tag">Cliente 3</span>
         <h3>Contadores</h3>
-        <p>Un plan según cuántas empresas llevan, desde $49.900 al mes. El contador trae a sus clientes a CODI.</p>
+        <p>Un plan según cuántas empresas llevan, desde $49.900 al mes. El contador trae a sus clientes a CODI. Abajo está cómo funciona cuando alguien maneja varias empresas o conjuntos.</p>
         <span class="tag" style="margin-top:14px">Ejemplos</span>
         <ul>
           <li>Conjunto de 120 apartamentos con citofonía y PQRS con IA: <b>$279.800</b> al mes.</li>
@@ -199,8 +199,45 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
         </ul>
       </div>
     </div>
+
+    <h3 style="margin-top:34px">Si maneja varias empresas o conjuntos</h3>
+    <div class="biz">
+      <div class="card">
+        <span class="tag">Contador o firma contable</span>
+        <h3>Paga un solo plan por todas sus empresas</h3>
+        <p>Dos opciones:</p>
+        <ul>
+          <li><b>Contador Base, $49.900 al mes</b>: contabilidad de empresas ilimitadas y 2 usuarios del despacho. No trae facturas: cada empresa compra su facturación y su nómina con 20 % de descuento. Es para el contador que solo lleva la contabilidad.</li>
+          <li><b>Contador Plus, de $149.900 a $2.399.900 al mes</b>: precio por número de empresas (de 5 hasta 200). Trae una bolsa de facturas que comparten todas las empresas y más usuarios del despacho. Es para el contador que también factura por sus clientes.</li>
+        </ul>
+        <p>La nómina se cobra sumando los empleados de todas sus empresas, no empresa por empresa.</p>
+        <p><b>Ejemplo:</b> un contador con 12 empresas toma Contador 20: <b>$429.900</b> al mes, unos $35.800 por empresa, con 1.000 facturas al mes compartidas y 5 usuarios.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Administradora de conjuntos</span>
+        <h3>Cada conjunto paga por su tamaño, con descuento desde el 5.º</h3>
+        <ul>
+          <li>Cada conjunto paga su plan según el número de apartamentos.</li>
+          <li>Desde el <b>5.º conjunto</b>, cada uno tiene <b>35 % de descuento</b> en el COMBO.</li>
+          <li>Gratis: <b>Mis copropiedades</b>, una pantalla con todos sus conjuntos (cartera, recaudo y pendientes de cada uno).</li>
+        </ul>
+        <p><b>Ejemplo:</b> 6 conjuntos de 100 apartamentos. Los 4 primeros pagan $97.900 cada uno y el 5.º y el 6.º pagan $63.635. Total: <b>$518.870</b> al mes.</p>
+        <p class="note">Falta decidir quién recibe la factura: cada conjunto la suya o la administradora una sola por todos.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Grupo de empresas del mismo dueño</span>
+        <h3>Un plan con varios NIT</h3>
+        <ul>
+          <li><b>Empresarial</b> y <b>CODI ERP</b> traen hasta 3 empresas o NIT.</li>
+          <li>Desde la 4.ª, cada empresa paga el 70 % del plan.</li>
+          <li>Para ver los estados financieros del grupo sumados está el paquete <b>Consolidación</b> ($59.900), que ya viene en CODI ERP.</li>
+        </ul>
+        <p><b>Ejemplo:</b> 4 empresas en Empresarial: $149.900 + $104.930 por la 4.ª = <b>$254.830</b> al mes.</p>
+      </div>
+    </div>
     <div class="how">
-      <div><b>Prueba gratis</b>30 días en conjuntos, 15 días en empresas.</div>
+      <div><b>Prueba gratis</b>15 días, solo para empresas y colegios. Los conjuntos no tienen prueba gratis.</div>
+      <div><b>Pago anual</b>Paga 10 meses y usa 12. En conjuntos es el único beneficio de entrada.</div>
       <div><b>Precio congelado</b>12 meses, y se renueva al mismo precio.</div>
       <div><b>Implementación incluida</b>Parametrización, activación ante la DIAN y capacitación, sin costo.</div>
       <div><b>Es una propuesta</b>Todos los precios parten de los de octubre y aún no están aprobados.</div>
@@ -502,7 +539,7 @@ document.getElementById('mods').innerHTML = '<thead><tr><th>Módulo</th><th>Para
 
 const RULES = [
  ['Precios de octubre', 'La lista de PH de octubre y el catálogo de octubre para empresas, con los cambios de esta página. Todo con IVA incluido.', 'Hoy la lista de PH no dice si incluye IVA.'],
- ['Prueba gratis', '30 días en PH (el arranque toma más) y 15 días con 10 documentos en empresas, sin tarjeta.', 'Hoy: 30 días en las cotizaciones y 15 en el catálogo.'],
+ ['Prueba gratis', '15 días con 10 documentos, solo para empresas y colegios, sin tarjeta. Los conjuntos no tienen prueba gratis: su beneficio es el pago anual (paga 10 meses, usa 12).', 'Hoy: 30 días en las cotizaciones y 15 en el catálogo.'],
  ['Pago anual', 'Paga 10 meses y usa 12 en todos los productos. Precio congelado 12 meses y renovación al mismo precio.', 'Siigo y Alegra suben a precio de lista al renovar.'],
  ['Documentos sin usar', 'Pasan al mes siguiente, máximo un mes de cupo. Los paquetes adicionales no vencen.', 'Hoy: una cotización dice que no se acumulan y la propuesta del 10 de diciembre dice que sí.'],
  ['Contadores y administradoras', 'Contadores: Contador Base o Contador Plus, y 20 % en la facturación y nómina de sus empresas. Administradoras: 35 % desde el 5.º conjunto con Mis copropiedades.', 'Hoy: 20 %, 35 % y plan Contadores al mismo tiempo.'],
@@ -634,7 +671,7 @@ function renderQuote() {
   val('qdoc').innerHTML = head(who) + '<h4>Plan recomendado: ' + esc(title) + '</h4>' + body + tot +
     '<h4>Qué incluye</h4><ul>' + inc.map(t => '<li>' + esc(t) + '</li>').join('') + '<li>Parametrización, activación ante la DIAN y capacitación en vivo, sin costo</li><li>Soporte por WhatsApp</li></ul>' +
     (ph ? '<h4>Recaudo</h4><ul><li>Botón PSE: la comisión la paga el residente al pagar ($2.900), o la copropiedad a $500 por pago</li><li>Recupera: cobro de cartera por etapas; la etapa prejurídica cobra 10 % de lo recuperado</li></ul>' : '') +
-    '<h4>Condiciones</h4><ul><li>Prueba gratis de ' + (ph ? 30 : 15) + ' días, sin tarjeta</li><li>Sin permanencia; cambio de plan sin penalidad</li><li>Precio congelado 12 meses y renovación al mismo precio</li><li>Cotización válida por 30 días</li></ul>' +
+    '<h4>Condiciones</h4><ul>' + (ph ? '<li>Pago anual: paga 10 meses y usa 12</li>' : '<li>Prueba gratis de 15 días, sin tarjeta</li>') + '<li>Sin permanencia; cambio de plan sin penalidad</li><li>Precio congelado 12 meses y renovación al mismo precio</li><li>Cotización válida por 30 días</li></ul>' +
     '<div class="sign"><div>Cliente o representante legal</div><div>Asesor CODI</div></div>';
 }
 function head(who) {
