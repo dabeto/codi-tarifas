@@ -121,6 +121,14 @@ ul.todo{padding-left:1.2em}ul.todo li{margin:.4em 0}
 .qs h3{font-size:17px}
 .qs ul{margin:0;padding-left:1.15em;font-size:15px}.qs li{margin:.3em 0}
 .qs li i{color:var(--dim);font-style:normal;font-size:13.5px;display:block}
+
+.biz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:18px;margin-top:22px}
+.biz .card p{font-size:15px}
+.biz .card ul{margin:.5em 0 0;padding-left:1.15em;font-size:15px}.biz .card li{margin:.3em 0}
+.biz .tag{display:inline-block;font:700 13px "Red Hat Text",sans-serif;color:var(--mag);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:14px;margin-top:18px}
+.how div{border-left:3px solid var(--mag);padding:2px 0 2px 12px;font-size:15px}
+.how b{display:block;font:700 16px "Red Hat Display",sans-serif}
 footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1px solid var(--line)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--dim);font-weight:600;white-space:normal}.stack td:empty{display:none}.row{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -137,6 +145,7 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
 </header>
 
 <nav class="toc" aria-label="Secciones"><div class="in">
+  <a href="#negocio">Cómo se cobra</a>
   <a href="#competencia">Frente a la competencia</a>
   <a href="#mejorar">Qué mejorar</a>
   <a href="#lista">Lista de precios ERP</a>
@@ -146,6 +155,58 @@ footer{padding:24px max(4vw,16px);color:var(--dim);font-size:13.5px;border-top:1
   <a href="#pendientes">Antes de publicar</a>
   <a href="#fuentes">Fuentes</a>
 </div></nav>
+
+<section id="negocio" class="soft">
+  <div class="in">
+    <h2>Cómo funciona el negocio y cómo se cobra</h2>
+    <p>CODI se vende como una <b>suscripción mensual</b>. El precio depende del tamaño del cliente: número de apartamentos en un conjunto, o facturas, empleados y usuarios en una empresa. Si paga el año por adelantado, paga 10 meses y usa 12. No hay permanencia.</p>
+    <div class="biz">
+      <div class="card">
+        <span class="tag">Cliente 1</span>
+        <h3>Conjuntos y edificios</h3>
+        <p>Se cobra por número de apartamentos o unidades.</p>
+        <ul>
+          <li><b>COMBO</b> (contabilidad, administración y app de residentes): de $35.900 al mes en un conjunto pequeño a $904.900 en uno de 2.000 unidades. Un conjunto de 100 apartamentos paga $97.900.</li>
+          <li><b>CODI Total</b>: lo anterior más citofonía, parqueadero, informe de gestión y proyectos de inversión. Un conjunto de 120 apartamentos paga $229.900.</li>
+          <li><b>Aparte</b>: asistente de PQRS con IA y vivienda turística.</li>
+          <li><b>Administradoras</b>: 35 % de descuento desde el 5.º conjunto.</li>
+          <li><b>Ingresos adicionales</b>: el residente paga $2.900 por cada pago en línea, y Recupera cobra un porcentaje de la cartera que recupera.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Cliente 2</span>
+        <h3>Empresas</h3>
+        <p>Cuatro planes según el tamaño:</p>
+        <ul>
+          <li><b>Esencial, $34.900</b>: 1 usuario y 50 facturas.</li>
+          <li><b>Profesional, $84.900</b>: 3 usuarios, 150 facturas y nómina hasta 10 empleados.</li>
+          <li><b>Empresarial, $149.900</b>: 5 usuarios, 400 facturas, nómina hasta 25 empleados, inventario y hasta 3 NIT.</li>
+          <li><b>CODI ERP, $249.900</b>: 10 usuarios, 1.000 facturas y todos los módulos ERP (compras, ventas, producción, activos, flujo de caja, proyectos y consolidación).</li>
+        </ul>
+        <p>Si se pasa de lo que trae su plan, paga solo lo de más: $300 por factura, de $8.000 a $12.000 por usuario, los empleados de más en nómina y los módulos sueltos. Colegios y fundaciones tienen 15 % de descuento.</p>
+        <p>Quien no quiere contabilidad puede comprar <b>solo facturación electrónica</b> (desde $14.900) o <b>solo nómina</b> (desde $27.900).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Cliente 3</span>
+        <h3>Contadores</h3>
+        <p>Un plan según cuántas empresas llevan, desde $49.900 al mes. El contador trae a sus clientes a CODI.</p>
+        <span class="tag" style="margin-top:14px">Ejemplos</span>
+        <ul>
+          <li>Conjunto de 120 apartamentos con citofonía y PQRS con IA: <b>$279.800</b> al mes.</li>
+          <li>Comercializadora con 250 facturas y 18 empleados: Empresarial, <b>$219.700</b> al mes.</li>
+          <li>Fábrica con 600 facturas, 60 empleados y 2 NIT: CODI ERP, <b>$369.800</b> al mes.</li>
+          <li>Colegio con 200 facturas y 40 empleados: Profesional con descuento, <b>$165.580</b> al mes.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="how">
+      <div><b>Prueba gratis</b>30 días en conjuntos, 15 días en empresas.</div>
+      <div><b>Precio congelado</b>12 meses, y se renueva al mismo precio.</div>
+      <div><b>Implementación incluida</b>Parametrización, activación ante la DIAN y capacitación, sin costo.</div>
+      <div><b>Es una propuesta</b>Todos los precios parten de los de octubre y aún no están aprobados.</div>
+    </div>
+  </div>
+</section>
 
 <section id="competencia">
   <div class="in">
